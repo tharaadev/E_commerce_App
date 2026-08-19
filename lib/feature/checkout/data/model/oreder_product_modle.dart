@@ -1,0 +1,35 @@
+import 'package:e_commerce/feature/home/domain/entities/cart_item_entity.dart';
+
+class OrderProductModel {
+  final String name;
+  final String code;
+  final String imageUrl;
+  final double price;
+  final int quantity;
+
+  OrderProductModel({
+    required this.name,
+    required this.code,
+    required this.imageUrl,
+    required this.price,
+    required this.quantity,
+  });
+  factory OrderProductModel.fromEntity({
+    required CartItemEntity cardItemEntity,
+  }) {
+    return OrderProductModel(
+      name: cardItemEntity.addProductInputEntity.name,
+      code: cardItemEntity.addProductInputEntity.code,
+      imageUrl: cardItemEntity.addProductInputEntity.imageUrl ?? '',
+      price: cardItemEntity.addProductInputEntity.price.toDouble(),
+      quantity: cardItemEntity.count,
+    );
+  }
+  toJson() => {
+    'name': name,
+    'code': code,
+    'imageUrl': imageUrl,
+    'price': price,
+    'quantity': quantity,
+  };
+}

@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "872898811441",
+    "project_id": "comerce-620aa",
+    "storage_bucket": "comerce-620aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872898811441:android:8679715e4117a9e8b5e710",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "872898811441-a2o7ujo94k9nq2v3937ppvjahelfsior.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.e_commerce",
+            "certificate_hash": "ef80213f66af2a13f9048bb0daf8f33be674c119"
+          }
+        },
+        {
+          "client_id": "872898811441-ouqei7r7sv4f1qteh00ds8412973sp5v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBV70xQPlY1Zo398ZIqd0YjjUetG-VmFzY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "872898811441-ouqei7r7sv4f1qteh00ds8412973sp5v.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "872898811441-f86nlr51shp35cn426la8o4u7eu4hrdh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.eCommerce"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
